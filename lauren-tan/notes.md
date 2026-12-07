@@ -110,7 +110,6 @@ pstack/
 - [ ] 详细阅读 `docs/guide/README.md`
 - [ ] 研究 23 个 principles 的具体内容
 - [ ] 在自己的项目中尝试 playbook 思维
-- [ ] 写一篇 LinkedIn 帖子分享这个学习
 
 ## 参考资料
 
