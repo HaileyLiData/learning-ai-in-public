@@ -1,13 +1,25 @@
 # Learning AI in Public
 
 > Inspired by Lauren Tan's "Learning in Public" philosophy.
-> Documenting my journey from Product Manager to Machine Learning Engineer.
+
+A collection of useful AI tools, workflows, and methods I'm learning from top engineers.
 
 ## About Me
 
-- **Background**: Architecture (6 years) → Product Manager at Flow Meditation App (2 years) → MLE Transition
-- **Current**: Master's student at University of Waterloo (Statistics/NLP/ML)
-- **Goal**: Machine Learning Engineer in Human-Centered AI / Healthcare AI
+- **Current**: Master's student at University of Waterloo
+- **Learning**: Data Analytics · Machine Learning · NLP
+- **Goal**: Machine Learning Engineer
+
+## What's in This Repo
+
+This is my **AI toolbox** - collecting and learning from the best:
+
+| Folder | What's Inside |
+|--------|---------------|
+| `01-ai-agent-workflows/` | Multi-agent systems, automation workflows |
+| `02-nlp-projects/` | NLP techniques, text processing |
+| `03-llm-evaluation/` | LLM evaluation, RAG, retrieval methods |
+| `04-tools-and-tips/` | Productivity tools, tips & tricks |
 
 ## Learning Tracks
 
@@ -29,14 +41,6 @@ Benefits:
 - Builds professional network
 - Creates a portfolio of learning
 - Helps others on similar journeys
-
-## Career Direction
-
-**Technical Focus**: NLP · Information Retrieval · LLM Evaluation · Applied ML
-
-**Industry Focus**: Mental Health AI · Healthcare AI · Human Well-being
-
-**Long-term Vision**: AI for Human Flourishing
 
 ## Connect
 
