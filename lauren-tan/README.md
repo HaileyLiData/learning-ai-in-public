@@ -26,3 +26,7 @@ She doesn't review AI code line by line. She reviews the **evidence** - screensh
 
 - `pstack/` - Her multi-agent workflow toolkit
 - `notes.md` - My learning notes
+
+## Applied case study
+
+- [Name That LLM — pstack-inspired orchestration](./case-study-name-that-llm/) · how I applied two playbooks, caught an invalid model substitution, and verified three public-solution reruns.

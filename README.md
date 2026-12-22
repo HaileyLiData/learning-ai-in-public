@@ -17,3 +17,7 @@ A collection of useful AI tools and methods from top engineers.
 ## Connect
 
 - GitHub: [@HaileyLiData](https://github.com/HaileyLiData)
+
+## Applied case studies
+
+- [Name That LLM: human-designed AI orchestration](./lauren-tan/case-study-name-that-llm/) — a pstack-inspired multi-agent reproduction study, with official Kaggle results and a reflection on verification and time.
