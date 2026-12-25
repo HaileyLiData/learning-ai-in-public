@@ -48,4 +48,23 @@ Next time, I would write step 01 before the first run, specifying what evidence 
 4. Record failed and blocked runs as such. Do not substitute easier methods without approval.
 5. Separate preparation time, queue time, compute time and human effort.
 
+## A run record for future experiments
+
+*December 24, 2026 — a reusable template derived from the completed case study, not a new Kaggle experiment.*
+
+The first result looked plausible but used different model weights. To catch that kind of mismatch before accepting a result, use one record per workstream:
+
+| Evidence to record | Value |
+|---|---|
+| Objective and acceptance criteria | `<what must be reproduced; metric and permitted deviations>` |
+| Source version and model artifacts | `<notebook revision, model/checkpoint IDs>` |
+| Execution configuration | `<dependencies, hardware, data version and seed if applicable>` |
+| Changes from the source | `<exact diff and approval for any substantive change>` |
+| Execution evidence | `<job ID, logs, output artifact and completion status>` |
+| Evaluation evidence | `<metric, reference result, actual result and submission ID>` |
+| Independent review | `<reviewer, verified evidence, remaining uncertainties>` |
+| Timing | `<active human time, queue time, compute time, total elapsed time>` |
+
+Acceptance requires both matching the agreed method and producing verifiable evaluation evidence. A high score cannot compensate for an unapproved model substitution. A small score difference should be recorded and assessed separately from method fidelity; a successful job is not automatically a successful reproduction. Mark unavailable evidence as unknown rather than estimated.
+
 Credit: [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack) inspired the workflow; the three source notebooks and their authors are credited in the companion ML report.
