@@ -67,4 +67,22 @@ The first result looked plausible but used different model weights. To catch tha
 
 Acceptance requires both matching the agreed method and producing verifiable evaluation evidence. A high score cannot compensate for an unapproved model substitution. A small score difference should be recorded and assessed separately from method fidelity; a successful job is not automatically a successful reproduction. Mark unavailable evidence as unknown rather than estimated.
 
+### Example: acceptance test for a retrieval-based QA feature
+
+*December 26, 2026 — a proposed test fixture for future projects, not a completed experiment.*
+
+Use a deliberately small, synthetic knowledge base before introducing an LLM or a larger dataset:
+
+- Source ID: `guide-01`
+- Source text: "Session A lasts five minutes."
+
+| Test input | Expected behavior |
+|---|---|
+| How long is Session A? | Answer "five minutes" and cite `guide-01`. |
+| How long is Session B? | Report insufficient evidence; do not invent a duration or citation. |
+
+**Acceptance criteria:** both cases must pass. For the supported question, check retrieval of the correct passage and whether the answer is grounded in it. For the unsupported question, check abstention separately. A retrieval miss, an unsupported answer and an incorrect citation are distinct failure modes.
+
+An agent can prepare the fixture, another can implement the feature, and a reviewer can check the outputs against the fixed expectations. Record the actual results only after running the tests. This makes verification independent of whether the generated answer sounds plausible.
+
 Credit: [Lauren Tan's pstack](https://github.com/cursor/plugins/tree/main/pstack) inspired the workflow; the three source notebooks and their authors are credited in the companion ML report.
